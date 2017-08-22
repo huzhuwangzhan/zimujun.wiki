@@ -14,6 +14,7 @@ and outputs Japanese subtitles.
 Note: The file format from quicktime audio record is m4a, you could use itunes to change the format to 16bit, sample rate 16kHz and mono channel. 
 `Convert a song’s file format Choose iTunes > Preferences, click General, and click Import Settings.
 In the Import Using pop-up menu, choose the format you want to convert songs to, and click OK to save the settings. Select one or more songs in your library and choose File > Create New Version > Create [format] Version.`
+Or [Audio format conversion cheat sheet (aka how to)](http://stefaanlippens.net/audio_conversion_cheat_sheet/)
 
 [Good Japanese beginner lesson](https://www.jpmarumaru.com/tw/minnanoChapter.asp)
 
