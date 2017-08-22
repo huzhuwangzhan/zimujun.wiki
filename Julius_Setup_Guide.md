@@ -11,3 +11,10 @@ and outputs Japanese subtitles.
 1. the [main.conf](https://github.com/julius-speech/dictation-kit/blob/master/main.jconf) line 233 listed input options to change and line 323 listed output options
 2. need to change [am-dnn.jconf](https://github.com/julius-speech/dictation-kit/blob/master/am-dnn.jconf) to change input channel
 3. quicktime records and saves file in m4a format in 2 channels, need to convert to 1 channel wav file format.
+Note: The file format from quicktime audio record is m4a, you could use itunes to change the format to 16bit, sample rate 16kHz and mono channel. 
+`Convert a song’s file format Choose iTunes > Preferences, click General, and click Import Settings.
+In the Import Using pop-up menu, choose the format you want to convert songs to, and click OK to save the settings. Select one or more songs in your library and choose File > Create New Version > Create [format] Version.`
+
+[Good Japanese beginner lesson](https://www.jpmarumaru.com/tw/minnanoChapter.asp)
+
+#### todo: modify outputs of the dictation tool
