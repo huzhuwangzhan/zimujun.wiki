@@ -19,4 +19,15 @@ Or [Audio format conversion cheat sheet (aka how to)](http://stefaanlippens.net/
 
 [Good Japanese beginner lesson](https://www.jpmarumaru.com/tw/minnanoChapter.asp)
 
-#### todo: modify outputs of the dictation tool
+#### Trial 2017/08/22: load input filelist and output command output to txt file
+1. Input file: 
+The [am-dnn.jconf](https://github.com/julius-speech/dictation-kit/blob/master/am-dnn.jconf), change inside line 18 to 
+`-input rawfile
+-filelist filename.txt` 
+where filename.txt is a file with wav files e.g. `atom-mac1.wav`. 
+2. Output file: 
+The [run-osx-dnn.sh](https://github.com/julius-speech/dictation-kit/blob/master/run-osx-dnn.sh) to `./bin/linux/julius -C main.jconf -C am-dnn.jconf -demo -dnnconf julius.dnnconf $* >output.txt`
+Then we could just read the last line in the output.txt. 
+e.g. 'sentence1:  初めまして 、 初めまして 、 集め まし て 、 新居 に は 遠く 財閥 、 彩 と 屋外 廻す 、 日本 人 です か 、 わたし も 兄 本陣 です か 、 日本 人 、 やめ て ね 。'
+
+#### Try run-osx-dnn.sh vs run-osx-dnncli.sh vs run-osx-gmm.sh
