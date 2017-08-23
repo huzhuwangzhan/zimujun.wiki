@@ -22,7 +22,9 @@ Or [Audio format conversion cheat sheet (aka how to)](http://stefaanlippens.net/
 #### Trial 2017/08/22: load input filelist and output command output to txt file
 1. Input file: 
 The [am-dnn.jconf](https://github.com/julius-speech/dictation-kit/blob/master/am-dnn.jconf), change inside line 18 to 
+
 `-input rawfile
+
 -filelist filename.txt` 
 where filename.txt is a file with wav files e.g. `atom-mac1.wav`. 
 2. Output file: 
