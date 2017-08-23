@@ -17,10 +17,10 @@ translation
 1. Google translate API
 Install google cloud sdk: https://cloud.google.com/sdk/docs/quickstart-mac-os-x
 Translate API quickstart: https://cloud.google.com/translate/docs/getting-started
-`$ gcloud auth list
-$ gcloud auth activate-service-account --key-file=zimujun-xxxxxxx.json 
-Activated service account credentials for: [zimujun@zimujun-177606.iam.gserviceaccount.com]
-$ gcloud beta auth application-default login
-$ export GOOGLE_APPLICATION_CREDENTIALS=/Users/PikeZHAO/Documents/Study/CS/huzhu/googlecloudSDK/zimujun-28017ecc37ae.json
-$ gcloud auth application-default print-access-token
-xxxxxxxxxxxxxxxxxx`
+`$ gcloud auth list  
+$ gcloud auth activate-service-account --key-file=zimujun-xxxxxxx.json  
+Activated service account credentials for: [zimujun@zimujun-177606.iam.gserviceaccount.com]  
+$ gcloud beta auth application-default login  
+$ export GOOGLE_APPLICATION_CREDENTIALS=/Users/PikeZHAO/Documents/Study/CS/huzhu/googlecloudSDK/zimujun-28017ecc37ae.json  
+$ gcloud auth application-default print-access-token  
+xxxxxxxxxxxxxxxxxx`  
