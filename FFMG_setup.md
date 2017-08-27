@@ -1,0 +1,1 @@
+[FFMG installtion](https://github.com/fluent-ffmpeg/node-fluent-ffmpeg/wiki/Installing-ffmpeg-on-Mac-OS-X)
