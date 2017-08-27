@@ -29,6 +29,6 @@ where filename.txt is a file with wav files e.g. `atom-mac1.wav`.
 The [run-osx-dnn.sh](https://github.com/julius-speech/dictation-kit/blob/master/run-osx-dnn.sh) to `./bin/linux/julius -C main.jconf -C am-dnn.jconf -demo -dnnconf julius.dnnconf $* >output.txt`
 Then we could just read the last line in the output.txt. 
 e.g. 'sentence1:  初めまして 、 初めまして 、 集め まし て 、 新居 に は 遠く 財閥 、 彩 と 屋外 廻す 、 日本 人 です か 、 わたし も 兄 本陣 です か 、 日本 人 、 やめ て ね 。'
-3. [Documentation of Julius](https://askubuntu.com/questions/420981/how-do-i-save-terminal-output-to-a-file)
+3. [Documentation of Julius](http://pumath.dl.osdn.jp/julius/47534/Juliusbook-4.1.5.pdf)
 
 #### Try run-osx-dnn.sh vs run-osx-dnncli.sh vs run-osx-gmm.sh
