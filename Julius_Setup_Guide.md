@@ -31,4 +31,6 @@ Then we could just read the last line in the output.txt.
 e.g. 'sentence1:  初めまして 、 初めまして 、 集め まし て 、 新居 に は 遠く 財閥 、 彩 と 屋外 廻す 、 日本 人 です か 、 わたし も 兄 本陣 です か 、 日本 人 、 やめ て ね 。'
 3. [Documentation of Julius](http://pumath.dl.osdn.jp/julius/47534/Juliusbook-4.1.5.pdf)
 
-#### Try run-osx-dnn.sh vs run-osx-dnncli.sh vs run-osx-gmm.sh
+#### Todo: 
+1. Google speech 2 text
+2. Play with Julius
