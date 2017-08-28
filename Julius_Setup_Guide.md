@@ -34,3 +34,13 @@ e.g. 'sentence1:  初めまして 、 初めまして 、 集め まし て 、 
 #### Todo: 
 1. Google speech 2 text
 2. Play with Julius, with different settings as well as different input file format such as `-input mfcfile # HTK format parameter file (MFCC) ` or `RAW(16bit(signed short),mono,big-endian) `
+
+
+#### Japanese native resources using Julius
+[How to use Julius](http://www.f.waseda.jp/kikuchi/tips/julius.html)
+
+[Run Julius in Python subprocess](http://blog.livedoor.jp/sce_info3-craft/archives/9248622.html)
+
+[Various Julius Releases](https://osdn.net/projects/julius/releases/)
+
+[Establish a post request server with Julius recognition](http://qiita.com/sayonari/items/65a5aea83d1fadac7d5c)
