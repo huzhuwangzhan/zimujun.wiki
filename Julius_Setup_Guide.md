@@ -33,4 +33,4 @@ e.g. 'sentence1:  初めまして 、 初めまして 、 集め まし て 、 
 
 #### Todo: 
 1. Google speech 2 text
-2. Play with Julius
+2. Play with Julius, with different settings as well as different input file format such as `-input mfcfile # HTK format parameter file (MFCC) ` or `RAW(16bit(signed short),mono,big-endian) `
