@@ -44,3 +44,5 @@ e.g. 'sentence1:  初めまして 、 初めまして 、 集め まし て 、 
 [Various Julius Releases](https://osdn.net/projects/julius/releases/)
 
 [Establish a post request server with Julius recognition](http://qiita.com/sayonari/items/65a5aea83d1fadac7d5c)
+
+[Julius for english?](http://aidiary.hatenablog.com/entry/20130706/1373093810)
