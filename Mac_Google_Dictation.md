@@ -28,4 +28,5 @@ if not os.path.isfile(INPUT_FILE):
 command = 'open -a TextEdit '+INPUT_FILE
 p = subprocess.Popen(command, shell=True,stdout= subprocess.PIPE)
 time.sleep(5)
-pyautogui.press(['fn','fn'])```
+pyautogui.press(['fn','fn']) 
+```
