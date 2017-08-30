@@ -11,6 +11,6 @@
 [A MacOS voice commander](https://github.com/floere/james)
 
 ### Auto Dictation Trial
-1. Following [Use mac dictation inside python](https://stackoverflow.com/questions/25717213/using-mac-s-dictation-inside-python), we need to install PyObjC first using "pip install -U pyobjc"
-2. Install pyautogui using ' pip install pyautogui'
-3. Double press 'fn' after import pyaudogui, using' pyautogui.press(['fn','fn']) '
+1. Following [Use mac dictation inside python](https://stackoverflow.com/questions/25717213/using-mac-s-dictation-inside-python), we need to install PyObjC first using ```pip install -U pyobjc```
+2. Install pyautogui using ```pip install pyautogui```
+3. Double press 'fn' after import pyaudogui, using ```pyautogui.press(['fn','fn'])```
