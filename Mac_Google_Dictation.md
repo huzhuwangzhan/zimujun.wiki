@@ -10,7 +10,21 @@
 
 [A MacOS voice commander](https://github.com/floere/james)
 
+[pypi/SoundFile](https://pypi.python.org/pypi/SoundFile/0.8.1)
+
 ### Auto Dictation Trial
 1. Following [Use mac dictation inside python](https://stackoverflow.com/questions/25717213/using-mac-s-dictation-inside-python), we need to install PyObjC first using ```pip install -U pyobjc```
 2. Install pyautogui using ```pip install pyautogui```
 3. Double press 'fn' after import pyaudogui, using ```pyautogui.press(['fn','fn'])```
+example: ```import subprocess
+import pyautogui
+import time
+import os
+INPUT_FILE = 'helloworld.txt'
+if not os.path.isfile(INPUT_FILE):
+    f = open(INPUT_FILE,'w')
+    f.close()
+command = 'open -a TextEdit '+INPUT_FILE
+p = subprocess.Popen(command, shell=True,stdout= subprocess.PIPE)
+time.sleep(5)
+pyautogui.press(['fn','fn'])```
