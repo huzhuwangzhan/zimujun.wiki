@@ -16,7 +16,8 @@
 1. Following [Use mac dictation inside python](https://stackoverflow.com/questions/25717213/using-mac-s-dictation-inside-python), we need to install PyObjC first using ```pip install -U pyobjc```
 2. Install pyautogui using ```pip install pyautogui```
 3. Double press 'fn' after import pyaudogui, using ```pyautogui.press(['fn','fn'])```
-example: ```import subprocess
+example: 
+```import subprocess
 import pyautogui
 import time
 import os
