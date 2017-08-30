@@ -21,12 +21,17 @@ example:
 import pyautogui
 import time
 import os
+INPUT_AUDIOFILE = 'audio_5_10s.wav'
 INPUT_FILE = 'helloworld.txt'
 if not os.path.isfile(INPUT_FILE):
     f = open(INPUT_FILE,'w')
     f.close()
+command = 'open -a Audacity '+INPUT_AUDIOFILE
+p = subprocess.Popen(command, shell=True,stdout= subprocess.PIPE)
+time.sleep(3)
+pyautogui.hotkey('shift','space')
 command = 'open -a TextEdit '+INPUT_FILE
 p = subprocess.Popen(command, shell=True,stdout= subprocess.PIPE)
-time.sleep(5)
+time.sleep(3)
 pyautogui.press(['fn','fn']) 
 ```
