@@ -16,22 +16,31 @@
 1. Following [Use mac dictation inside python](https://stackoverflow.com/questions/25717213/using-mac-s-dictation-inside-python), we need to install PyObjC first using ```pip install -U pyobjc```
 2. Install pyautogui using ```pip install pyautogui```
 3. Double press 'fn' after import pyaudogui, using ```pyautogui.press(['fn','fn'])```
-example: 
+4. Install soundfile and sounddevice using ```pip install soundfile``` and ```brew install portaudio```, ```pip install pyaudio```.
+example of running all these automatically (make sure your dictation using soundflower channel 2): 
 ```import subprocess
 import pyautogui
 import time
 import os
+import soundfile as sf
+import sounddevice as sd
 INPUT_AUDIOFILE = 'audio_5_10s.wav'
 INPUT_FILE = 'helloworld.txt'
 if not os.path.isfile(INPUT_FILE):
     f = open(INPUT_FILE,'w')
     f.close()
-command = 'open -a Audacity '+INPUT_AUDIOFILE
-p = subprocess.Popen(command, shell=True,stdout= subprocess.PIPE)
-time.sleep(3)
-pyautogui.hotkey('shift','space')
+#Method 1-------
+# command = 'open -a Audacity '+INPUT_AUDIOFILE
+# p = subprocess.Popen(command, shell=True,stdout= subprocess.PIPE)
+# time.sleep(3)
+# pyautogui.hotkey('shift','space')
+#Method 2-------
+data, samplerate = sf.read(INPUT_AUDIOFILE)
+# sd.query_devices()
+sd.play(data,samplerate,device=3)
+# ----
 command = 'open -a TextEdit '+INPUT_FILE
 p = subprocess.Popen(command, shell=True,stdout= subprocess.PIPE)
 time.sleep(3)
-pyautogui.press(['fn','fn']) 
+pyautogui.press(['fn','fn'])
 ```
