@@ -24,6 +24,7 @@ import time
 import os
 import soundfile as sf
 import sounddevice as sd
+import subprocess
 INPUT_AUDIOFILE = 'audio_5_10s.wav'
 INPUT_FILE = 'helloworld.txt'
 if not os.path.isfile(INPUT_FILE):
@@ -44,3 +45,9 @@ p = subprocess.Popen(command, shell=True,stdout= subprocess.PIPE)
 time.sleep(3)
 pyautogui.press(['fn','fn'])
 ```
+
+### How to Add Punctuation
+#### Requirements
+- Inputs: Soundwave data array
+- Intermedia Outputs: audio breaks with time stamps
+- Final Outputs: text breaks with punctuatation
