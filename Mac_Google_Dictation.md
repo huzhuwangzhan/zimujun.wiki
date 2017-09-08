@@ -74,3 +74,6 @@ for i, chunk in enumerate(audio_chunks):
 * What is the difference between 0 dB and 0 dBFS?
 In summary - decibels are used to describe differences or changes in level. 0 dB means 'no change'.
 Values in dBFS are used to describe signal levels in comparison with the highest level your system can handle.
+
+* Miscellaneous:
+Conda install virtual environment better use ```ipython``` argument, [reference](https://github.com/conda/conda/issues/1304)
