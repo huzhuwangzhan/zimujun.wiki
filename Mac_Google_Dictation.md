@@ -76,4 +76,4 @@ In summary - decibels are used to describe differences or changes in level. 0 dB
 Values in dBFS are used to describe signal levels in comparison with the highest level your system can handle.
 
 * Miscellaneous:
-Conda install virtual environment better use ```ipython``` argument, [reference](https://github.com/conda/conda/issues/1304)
+Conda install virtual environment better use ```ipython``` argument, like ```conda create -n test1 python=2.7 ipython``` [reference](https://github.com/conda/conda/issues/1304)
