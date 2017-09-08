@@ -62,7 +62,7 @@ from pydub.playback import play
 INPUT_AUDIOFILE = 'Chinese_story_wav.wav'
 sound_file = AudioSegment.from_wav(INPUT_AUDIOFILE)
 print('average loudness of the sound is ', sound_file.dBFS)
-audio_chunks = split_on_silence(sound_file,min_silence_len=500,silence_thresh=-40)
+audio_chunks,non_silent_ranges = split_on_silence(sound_file,min_silence_len=500,silence_thresh=-40)
 for i, chunk in enumerate(audio_chunks):
     if not os.path.exists("./splitAudio/"):
         os.mkdir("./splitAudio/")
