@@ -2,6 +2,8 @@ Welcome to the zimujun wiki!
 
 ### Road map
 1. noise reduction for multisensory signals using ICA
+1.1 ICA
+1.2 clean wav to multiple sub-wav: Finished. 
 2. speech to text
 3. text translation
 4. plug in to movie and run 
