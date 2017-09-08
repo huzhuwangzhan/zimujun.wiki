@@ -16,7 +16,7 @@
 1. Following [Use mac dictation inside python](https://stackoverflow.com/questions/25717213/using-mac-s-dictation-inside-python), we need to install PyObjC first using ```pip install -U pyobjc```
 2. Install pyautogui using ```pip install pyautogui```
 3. Double press 'fn' after import pyaudogui, using ```pyautogui.press(['fn','fn'])```
-4. Install soundfile and sounddevice using ```pip install soundfile``` and ```brew install portaudio```, ```pip install pyaudio```.
+4. Install soundfile and sounddevice using ```pip install soundfile```,```pip install sounddevice``` and ```brew install portaudio```, ```pip install pyaudio```,```pip install pydub```.
 example of running all these automatically (make sure your dictation using soundflower channel 2): 
 ```import subprocess
 import pyautogui
