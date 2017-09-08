@@ -52,11 +52,14 @@ pyautogui.press(['fn','fn'])
 - Intermedia Outputs: audio breaks with time stamps
 - Final Outputs: text breaks with punctuatation
 
+[A good reference article](https://github.com/jiaaro/pydub/issues/169)
 ```
 # break sound wave based on quietness
 from pydub import AudioSegment
 from pydub.silence import split_on_silence
+from pydub.playback import play
 
+INPUT_AUDIOFILE = 'Chinese_story_wav.wav'
 sound_file = AudioSegment.from_wav(INPUT_AUDIOFILE)
 print('average loudness of the sound is ', sound_file.dBFS)
 audio_chunks = split_on_silence(sound_file,min_silence_len=500,silence_thresh=-40)
