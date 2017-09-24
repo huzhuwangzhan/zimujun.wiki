@@ -42,7 +42,7 @@ very bad;
 - also the Mac dictation tool is not robust and if we can find a better dictation tool that would be best
 
 Next Phase TO-DO:
-- Detect and identify human speech from a video of different sounds, for example, an audio of 20 seconds, human speech in the first 10 seconds, engine sound in the 2nd 10 sounds, how to only identify and feed the 1st 10 seconds human voice chunk to dictation? 
+- Detect and identify human speech from a video of different sounds, for example, an audio of 20 seconds, human speech in the first 10 seconds, engine sound in the 2nd 10 sounds, how to only identify and feed the 1st 10 seconds human voice chunk to dictation? maybe to use [google audioset data](https://research.google.com/audioset/ontology/human_voice_1.html)  to train a deep learning model? 
 - Separate speech from background, music sounds: this is needed when human speech are mixed with other sounds at the same time, we need to extract human sound before feeding to dictation. We identified several tools listed here [voice separation](https://github.com/huzhuwangzhan/zimujun/wiki/Voice-Separation), we tried the 2nd tool which works okay with some noisy sound generated in the background; To use the 1st deep learning frame we need to request the [iKala dataset](http://mac.citi.sinica.edu.tw/ikala/) from the author.
 - A better, more robust dictation tool?! 
 
