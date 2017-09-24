@@ -31,8 +31,17 @@ xxxxxxxxxxxxxxxxxx
 Python environment:Python2.7 (DC's conda env is audio, source activate it first)
 Script: utilities.py in development branch
 Completed functions: 
-- split non silence parts from a speech audio and save them into a directory(splitAudio())
-- dictating non silent audios to text using Mac dictation tool(audio_2_text())
-- translate into a different language( translate_fileio())
+- split non silence parts from a speech audio and save them into a directory:splitAudio()
+- dictating non silent audios to text using Mac dictation tool:audio_2_text()
+- translate into a different language: translate_fileio()
 
+Limitations:
+- this implementation assumes the input audio has pure human speech voice with silence;
+if the audio has speech mixed with background music or other sounds, the dictation performance is 
+very bad;
+- also the Mac dictation tool is not robust and if we can find a better dictation tool that would be best
+
+Next Phase TO-DO:
+- Detect and identify human speech from a video of different sounds
+- Separate speech from background, music sounds
 
