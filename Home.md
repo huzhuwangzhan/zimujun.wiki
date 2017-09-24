@@ -28,4 +28,11 @@ $ gcloud auth application-default print-access-token
 xxxxxxxxxxxxxxxxxx
 ``` 
 #### Wrap-up 1st stage - 2017/09/23
-Python environment:Python2.7
+Python environment:Python2.7 (DC's conda env is audio, source activate it first)
+Script: utilities.py in development branch
+Completed functions: 
+- split non silence parts from a speech audio and save them into a directory(splitAudio())
+- dictating non silent audios to text using Mac dictation tool(audio_2_text())
+- translate into a different language( translate_fileio())
+
+
