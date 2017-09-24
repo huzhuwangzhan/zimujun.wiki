@@ -27,3 +27,5 @@ $ export GOOGLE_APPLICATION_CREDENTIALS=/Users/PikeZHAO/Documents/Study/CS/huzhu
 $ gcloud auth application-default print-access-token   
 xxxxxxxxxxxxxxxxxx
 ``` 
+#### Wrap-up 1st stage - 2017/09/23
+Python environment:Python2.7
